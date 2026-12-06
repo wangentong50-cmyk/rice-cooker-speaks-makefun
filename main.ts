@@ -14,3 +14,4 @@ chmodSync("/output/entry.txt", 0o644);
 console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
 console.log(LINE);
 // Entry written: one line in the rice cooker's voice, UTF-8.
+// Revision: header wording reviewed once more before submission; entry text unchanged.
